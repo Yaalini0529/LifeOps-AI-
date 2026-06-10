@@ -1,0 +1,366 @@
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #081026 0%,
+        #0F1A3A 46%,
+        #16204A 100%
+    );
+    color: #E2E8F0;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.stApp ::selection {
+    background: rgba(124, 58, 237, 0.35);
+    color: #ffffff;
+}
+
+.page-header {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 28px;
+    padding: 32px;
+    margin-bottom: 28px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.25);
+}
+
+.page-header h1 {
+    margin: 0;
+    color: #F8FAFC;
+    font-size: 3rem;
+    letter-spacing: -0.04em;
+}
+
+.page-header p {
+    margin: 14px 0 0;
+    color: #CBD5E1;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 860px;
+}
+
+/* Page header icon styling */
+.page-header h1 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.page-header h1 svg {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    color: #A78BFA;
+}
+
+.page-header h1 svg path,
+.page-header h1 svg rect,
+.page-header h1 svg circle {
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.6;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.feature-card,
+.summary-card,
+.quick-note {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 22px;
+    padding: 24px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.16);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.feature-card:hover,
+.summary-card:hover,
+.quick-note:hover {
+    transform: translateY(-3px);
+    border-color: rgba(124, 58, 237, 0.28);
+}
+
+.feature-card h3,
+.summary-card h3,
+.quick-note h3 {
+    margin-top: 0;
+    color: #F8FAFC;
+    font-size: 1.15rem;
+}
+
+.feature-card p,
+.summary-card p,
+.quick-note p {
+    margin: 10px 0 0;
+    color: #CBD5E1;
+    font-size: 0.98rem;
+    line-height: 1.7;
+}
+
+.section-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.section-card h2,
+.section-card h3,
+.section-card p {
+    color: #E2E8F0;
+}
+
+section[data-testid="stSidebar"] {
+    background: rgba(9, 14, 30, 0.96);
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #E2E8F0 !important;
+}
+
+label,
+.stTextInput label,
+.stNumberInput label,
+.stDateInput label,
+.stSelectbox label,
+.stForm label,
+.stSlider label,
+.stMarkdown label {
+    color: #E2E8F0 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: rgba(226, 232, 240, 0.65) !important;
+}
+
+input,
+textarea {
+    color: #0F172A !important;
+    caret-color: #0F172A !important;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 26px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.22);
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 22px 56px rgba(124, 58, 237, 0.22);
+}
+
+.metric-card {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.24), rgba(168, 85, 247, 0.18));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 22px;
+    padding: 24px;
+    text-align: center;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+    transition: all 0.3s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 38px rgba(124, 58, 237, 0.28);
+}
+
+.metric-card h4 {
+    color: #CBD5E1;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.metric-card h1 {
+    color: white;
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+.stButton button {
+    background: linear-gradient(90deg, #7C3AED, #A855F7);
+    color: white !important;
+    border-radius: 14px;
+    border: none;
+    height: 52px;
+    font-weight: 700;
+    font-size: 0.98rem;
+    transition: all 0.3s ease;
+}
+
+.stButton button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.52);
+}
+
+.stTextInput input,
+.stTextInput textarea,
+.stNumberInput input,
+.stDateInput input,
+.stSelectbox div[data-baseweb="select"],
+.stSelectbox div[data-baseweb="select"] input,
+.stSelectbox div[data-baseweb="select"] > div,
+.stSelectbox div[data-baseweb="select"] [role="combobox"] input,
+.stTextArea textarea,
+input,
+textarea,
+select {
+    background-color: rgba(255, 255, 255, 0.96) !important;
+    color: #0F172A !important;
+    -webkit-text-fill-color: #0F172A !important;
+    caret-color: #0F172A !important;
+    border-radius: 14px !important;
+    border: 1px solid rgba(15, 23, 42, 0.12) !important;
+}
+
+[data-testid="stDataFrame"] {
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.roadmap-card {
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 24px;
+    padding: 26px;
+    margin-bottom: 22px;
+}
+
+.roadmap-card h4 {
+    margin-bottom: 14px;
+}
+
+.resource-box {
+    background: rgba(124, 58, 237, 0.18);
+    border-left: 4px solid #7C3AED;
+    border-radius: 14px;
+    padding: 18px;
+    margin: 18px 0;
+    color: #E2E8F0;
+    line-height: 1.7;
+}
+
+.resource-box strong {
+    color: #A78BFA;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, #7C3AED, #A855F7);
+}
+
+h1 {
+    font-weight: 700;
+}
+
+h2, h3 {
+    color: #F8FAFC;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0B1023;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #7C3AED;
+    border-radius: 10px;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent !important;
+    height: 0px !important;
+}
+
+[data-testid="stToolbar"] {
+    display: none !important;
+}
+
+[data-testid="stDecoration"] {
+    display: none !important;
+}
+
+.block-container {
+    padding-top: 1rem !important;
+    margin-top: 0rem !important;
+}
+
+.main .block-container {
+    max-width: 1150px !important;
+    padding-top: 1rem !important;
+}
+
+html,
+body,
+.main,
+[data-testid="stAppViewContainer"] {
+    background: #081026 !important;
+}
+
+/* Accessibility / visibility enhancements */
+/* Make metric values and labels much more prominent */
+div[data-testid="metric-container"] .metric-value,
+div[data-testid="stMetric"] .metric-value,
+div[data-testid="metric-container"] .value,
+div[data-testid="stMetric"] .stMetricValue {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+    font-weight: 800 !important;
+    font-size: 2.0rem !important;
+    line-height: 1.0 !important;
+}
+
+div[data-testid="metric-container"] .metric-label,
+div[data-testid="stMetric"] .metric-label,
+div[data-testid="metric-container"] .label,
+div[data-testid="stMetric"] .stMetricLabel {
+    color: #E6EEF8 !important;
+    opacity: 0.95 !important;
+    font-weight: 700 !important;
+    font-size: 0.95rem !important;
+}
+
+/* Ensure markdown and small helper text is readable */
+div[data-testid="stMarkdownContainer"] *,
+div[data-testid="stMarkdownContainer"] p,
+div[data-testid="stMarkdownContainer"] span,
+div[data-testid="stMarkdownContainer"] li {
+    color: #F1F5F9 !important;
+    opacity: 1 !important;
+}
+
+/* Page header paragraph contrast */
+.page-header p {
+    color: #F8FAFC !important;
+    font-weight: 600 !important;
+}
+
+/* Make small labels in side panels clearer */
+section[data-testid="stSidebar"] .css-1lcbmhc,
+section[data-testid="stSidebar"] label {
+    color: #E6EEF8 !important;
+    font-weight: 600 !important;
+}
+
+/* Fallback: force higher contrast for any faded text nodes */
+.main * {
+    color: inherit;
+}
